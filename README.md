@@ -5,7 +5,11 @@ An interactive 5-page Power BI dashboard analyzing banking performance across cu
 > ⚠️ All data is fictional and generated for training purposes.
 
 ## 📸 Preview
-("C:\Users\xmary\Pictures\Screenshots\Screenshot 2026-12-06 165224.png")
+![Welcome](Screenshot%202026-12-06%20165224.png)
+![Overview](Screenshot%202026-12-06%20165245.png)
+![Financial](Screenshot%202026-12-06%20165308.png)
+![Branch](Screenshot%202026-12-06%20165331.png)
+![Customers](Screenshot%202026-12-06%20165349.png)
 
 ## 🎯 Business Questions Answered
 - How are transactions distributed across channels and types?
